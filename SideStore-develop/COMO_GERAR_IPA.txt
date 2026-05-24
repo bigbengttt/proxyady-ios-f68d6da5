@@ -1,0 +1,11 @@
+PROJETO REVISADO V4
+
+- Deixei apenas .github/workflows/unsigned_ipa.yml ativo.
+- Workflow agora testa 3 schemes: "SideStore - Release", "AltStore" e "SideStore".
+- Corrige assinatura para unsigned/no-sign.
+- Restaura dependências do .gitmodules manualmente.
+- Valida CFBundleExecutable antes de empacotar IPA.
+- Se falhar, o GitHub vai subir Artifact "build-logs" com o erro real do xcodebuild.
+
+Arquivo final esperado no GitHub Actions:
+Artifacts -> SideStore-unsigned.ipa
